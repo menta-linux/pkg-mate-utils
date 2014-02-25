@@ -27,7 +27,7 @@ Build-Depends: debhelper (>= 9),
                mate-doc-utils-gnome | gnome-doc-utils,
                libglib2.0-doc,
                libgtk2.0-doc
-Standards-Version: 3.9.3
+Standards-Version: 3.9.5
 Homepage: http://www.mate-desktop.org/
 
 Package: mate-utils
