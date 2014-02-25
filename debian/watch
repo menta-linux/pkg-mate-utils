@@ -1,2 +1,2 @@
 version=3
-http://pub.mate-desktop.org/releases/(\d\.\d)/mate-utils-(.*)\.tar\.xz
+http://pub.mate-desktop.org/releases/(\d\.(12|14|16|6|8|10))/mate-utils-(.*)\.tar\.xz
