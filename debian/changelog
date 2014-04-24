@@ -1,7 +1,5 @@
-mate-utils (1.6.1-1) UNRELEASED; urgency=low
+mate-utils (1.8.0-1) UNRELEASED; urgency=low
 
   * Initial release. (Closes: #734990).
 
- -- Stefano Karapetsas <stefano@karapetsas.com>  Mon, 06 Jan 2014 16:40:40 +0200
-
-
+ -- Vangelis Mouhtsis <vangelis@gnugr.org>  Thu, 24 Apr 2014 09:11:43 +0300
