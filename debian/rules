@@ -9,6 +9,7 @@ DEB_BUILD_PARALLEL = 1
 DEB_DH_INSTALL_ARGS += --list-missing
 
 DEB_CONFIGURE_EXTRA_FLAGS += --disable-scrollkeeper \
+                             --disable-silent-rules \
                              --libexecdir=/usr/lib/mate-utils
 
 DEB_CONFIGURE_SCRIPT := ./autogen.sh
