@@ -26,7 +26,7 @@ Files: mate-dictionary/libgdict/gdict-client-context.c
        mate-dictionary/libgdict/gdict-utils.h
        mate-dictionary/libgdict/gdict-version.h
        mate-dictionary/libgdict/gdict.h
-Copyright: 2005, 2006, Emmanuele Bassi <ebassi@gmail.com>
+Copyright: 2005-2006, Emmanuele Bassi <ebassi@gmail.com>
 License: LGPL-2+
 
 Files: mate-dictionary/src/gdict-about.h
@@ -57,7 +57,7 @@ Files: baobab/src/baobab-prefs.c
        baobab/src/baobab.h
        baobab/src/callbacks.c
        baobab/src/callbacks.h
-Copyright: 2005, 2006, Fabio Marzocca <thesaltydog@gmail.com>
+Copyright: 2005-2006, Fabio Marzocca <thesaltydog@gmail.com>
 License: GPL-2+
 
 Files: mate-screenshot/screenshot-dialog.c
@@ -67,7 +67,7 @@ Files: mate-screenshot/screenshot-dialog.c
        mate-screenshot/screenshot-shadow.c
        mate-screenshot/screenshot-shadow.h
        mate-screenshot/screenshot-utils.h
-Copyright: 2001, 2006, Jonathan Blandford <jrb@alum.mit.edu>
+Copyright: 2001-2006, Jonathan Blandford <jrb@alum.mit.edu>
 License: GPL-2+
 
 Files: logview/logview-log.c
@@ -86,7 +86,7 @@ Files: logview/logview-about.h
        logview/logview-loglist.c
        logview/logview-loglist.h
        logview/logview-prefs.h
-Copyright: 2004, 2005, Vincent Noel <vnoel@cox.net>
+Copyright: 2004-2005, Vincent Noel <vnoel@cox.net>
            2008, Cosimo Cecchi <cosimoc@gnome.org>
 License: GPL-2+
 
@@ -96,18 +96,8 @@ Files: gsearchtool/gsearchtool-callbacks.c
        gsearchtool/gsearchtool-support.h
        gsearchtool/gsearchtool.c
        gsearchtool/gsearchtool.h
-Copyright: 1998, 2002, the Free Software Foundation
+Copyright: 1998-2002, Free Software Foundation, Inc.
 License: GPL-2+
-
-Files: logview/tests/test-reader.c
-       mate-dictionary/libgdict/gdict-enum-types.c
-       mate-dictionary/libgdict/gdict-enum-types.h
-       mate-dictionary/libgdict/gdict-marshal.c
-       mate-dictionary/src/main.c
-Copyright: *No copyright*
-License: UNKNOWN
-Specified files lack copyright/license information in the
-(non-present) file header.
 
 Files: logview/logview-app.c
        logview/logview-app.h
@@ -120,7 +110,7 @@ Files: baobab/src/baobab-chart.c
        baobab/src/baobab-chart.h
        baobab/src/baobab-ringschart.c
        baobab/src/baobab-treemap.c
-Copyright: 2006, 2008, Igalia
+Copyright: 2006-2008, Igalia
 License: GPL-2+
 
 Files: logview/logview-filter-manager.c
@@ -134,7 +124,7 @@ Files: libeggsmclient/eggdesktopfile.h
        libeggsmclient/eggsmclient-private.h
        libeggsmclient/eggsmclient.c
        libeggsmclient/eggsmclient.h
-Copyright: 2007, Novell, Inc
+Copyright: 2007, Novell, Inc.
 License: LGPL-2+
 
 Files: mate-screenshot/screenshot-utils.c
@@ -157,7 +147,7 @@ License: GPL-2+
 
 Files: baobab/src/baobab-remote-connect-dialog.c
        baobab/src/baobab-remote-connect-dialog.h
-Copyright: 2003, Red Hat, Inc
+Copyright: 2003, Red Hat, Inc.
            2005, Fabio Marzocca
 License: GPL-2+
 
@@ -184,16 +174,12 @@ License: LGPL-2+
 
 Files: mate-dictionary/src/gdict-sidebar.c
        mate-dictionary/src/gdict-sidebar.h
-Copyright: 2004, Red Hat, Inc
+Copyright: 2004, Red Hat, Inc.
            2006, Emmanuele Bassi <ebassi@gmail.com>
 License: LGPL-2.1+
 
-Files: ltmain.sh
-Copyright: 1996, 2001, 2003-2006
-License: GPL-2+
-
 Files: mate-dictionary/src/gdict-about.c
-Copyright: 2005, 2006, Emmanuele Bassi
+Copyright: 2005-2006, Emmanuele Bassi
 License: GPL-2+
 
 Files: logview/logview-prefs.c
@@ -210,69 +196,165 @@ Copyright: 2001, Jonathan Blandford <jrb@alum.mit.edu>
 License: GPL-2+
 
 Files: logview/logview-main.c
-Copyright: 2004, 2005, 2008, Vincent Noel, Cosimo Cecchi and others.\n"
+Copyright: 2004-2008, Vincent Noel, Cosimo Cecchi and others
 License: GPL-2+
 
 Files: libeggsmclient/eggsmclient-xsmp.c
-Copyright: 1998, Carsten Schaar, and twm
+Copyright: 1998, Carsten Schaar
            1998, The Open Group
-           2007, Novell, Inc
+           2007, Novell, Inc.
 License: LGPL-2+
 
 Files: libeggsmclient/eggdesktopfile.c
-Copyright: 1999, 2000, Red Hat Inc
+Copyright: 1999, 2000, Red Hat, Inc.
            2001, George Lebl
-           2007, Novell, Inc
+           2007, Novell, Inc.
 License: LGPL-2+
+
+Files: baobab/data/Makefile.am
+       baobab/data/*.ui
+       baobab/data/*.1
+       baobab/data/*.convert
+       baobab/data/*.in
+       baobab/Makefile.am
+       baobab/pixmaps/24x24/Makefile.am
+       baobab/pixmaps/24x24/*.png
+       baobab/pixmaps/scalable/Makefile.am
+       baobab/pixmaps/scalable/*.svg
+       baobab/pixmaps/Makefile.am
+       baobab/pixmaps/*.png
+       baobab/src/Makefile.am
+       gsearchtool/data/Makefile.am
+       gsearchtool/data/*.png
+       gsearchtool/libmateui-deprecated/Makefile.am
+       gsearchtool/Makefile.am
+       gsearchtool/*.1
+       gsearchtool/*.convert
+       gsearchtool/*.in
+       libeggsmclient/Makefile.am
+       logview/data/Makefile.am
+       logview/data/*.1
+       logview/data/*.convert
+       logview/data/*.in
+       logview/data/*.ui
+       logview/data/*.xml
+       logview/tests/Makefile.am
+       logview/tests/test-reader.c
+       logview/Makefile.am
+       logview/logview-marshal.list
+       m4/Makefile.am
+       m4/shave-libtool.in
+       m4/shave.in
+       m4/shave.m4
+       mate-dictionary/data/Makefile.am
+       mate-dictionary/data/*.1
+       mate-dictionary/data/*.convert
+       mate-dictionary/data/*.in
+       mate-dictionary/data/*.ui
+       mate-dictionary/data/*.xml
+       mate-dictionary/docs/reference/gdict/Makefile.am
+       mate-dictionary/docs/reference/gdict/gdict*
+       mate-dictionary/docs/reference/gdict/*.in
+       mate-dictionary/docs/reference/Makefile.am
+       mate-dictionary/docs/Makefile.am
+       mate-dictionary/docs/source-configuration.txt
+       mate-dictionary/libgdict/Makefile.am
+       mate-dictionary/libgdict/gdict-enum-types.c
+       mate-dictionary/libgdict/gdict-enum-types.h
+       mate-dictionary/libgdict/gdict-marshal.c
+       mate-dictionary/libgdict/*.in
+       mate-dictionary/libgdict/*.list
+       mate-dictionary/src/Makefile.am
+       mate-dictionary/src/main.c
+       mate-dictionary/Makefile.am
+       mate-screenshot/Makefile.am
+       mate-screenshot/*.1
+       mate-screenshot/*.convert
+       mate-screenshot/*.in
+       mate-screenshot/*.ui
+       Makefile.am
+       configure.ac
+       autogen.sh
+Copyright: *No copyright*
+License: GPL-2+ or LGPL-2.1+
+Comment:
+ Using licenses either as found in the COPYING or 
+ the COPYING.libs file.
 
 Files: debian/*
-Copyright: 2011, Stefano Karapetsas <stefano@karapetsas.com>
-           2013, Mike Gabriel <sunweaver@debian.org>
+Copyright: 2011-2014, Stefano Karapetsas <stefano@karapetsas.com>
+           2014, Mike Gabriel <sunweaver@debian.org>
 License: GPL-2+
 
 License: GPL-2+
- 
-This package is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-.
-This package is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU Genaral Public License for more details.
-.
-You should have received a copy og the GNU General Public License
-along with this program. If not, see <http://www.gnu.org/licenses/>
-.
-On Debian systems, the complete text of the GNU General
-Public License version 2 can be found in "/usr/share/common-licenses/GPL-2".
+ This package is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ GNU Genaral Public License for more details.
+ .
+ You should have received a copy og the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>
+ .
+ On Debian systems, the complete text of the GNU General
+ Public License version 2 can be found in "/usr/share/common-licenses/GPL-2".
+
+License: GPL-3+
+ This package is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ GNU Genaral Public License for more details.
+ .
+ You should have received a copy og the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>
+ .
+ On Debian systems, the complete text of the GNU General
+ Public License version 3 can be found in "/usr/share/common-licenses/GPL-3".
 
 License: LGPL-2+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ You should have received a copy of the GNU Library General Public
+ License along with this library; if not, write to the Free Software
+ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
+ .
+ On Debian systems, the complete text of the GNU General
+ Public License version LGPL-2 can be found in "/usr/share/common-licenses/LGPL-2".
 
-  The licenses for most software are designed to take away your
-freedom to share and change it. By contrast, the GNU General Public
-Licenses are intended to guarantee your freedom to share and change
-free software--to make sure the software is free for all its users.
-
-  This license, the Library General Public License, applies to some
-specially designated Free Software Foundation software, and to any
-other libraries whose authors decide to use it. You can use it for
-your libraries, too.
-
-  When we speak of free software, we are referring to freedom, not
-price. Our General Public Licenses are designed to make sure that you
-have the freedom to distribute copies of free software (and charge for
-this service if you wish), that you receive source code or can get it
-if you want it, that you can change the software or use pieces of it
-in new free programs; and that you know you can do these things.
-
-  To protect your rights, we need to make restrictions that forbid
-anyone to deny you these rights or to ask you to surrender the rights.
-These restrictions translate to certain responsibilities for you if
-you distribute copies of the library, or if you modify it.
-.
-On Debian systems, the complete text of the GNU General
-Public License version LGPL-2 can be found in "/usr/share/common-licenses/LGPL-2".
-
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2.1 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ You should have received a copy of the GNU Lesser General Public
+ License along with this library; if not, write to the Free Software
+ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston,
+ MA  02110-1301  USA
+ .
+ On Debian systems, the full text of the GNU Lesser General Public
+ License version 2,1 can be found in the file
+ `/usr/share/common-licenses/LGPL-2.1'.
 
