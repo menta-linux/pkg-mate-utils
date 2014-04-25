@@ -1,0 +1,53 @@
+Description: Add keywords key to .desktop files
+Author: Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+Forwarded: https://github.com/mate-desktop/mate-utils/issues/63
+--- a/baobab/data/mate-disk-usage-analyzer.desktop.in.in
++++ b/baobab/data/mate-disk-usage-analyzer.desktop.in.in
+@@ -8,6 +8,7 @@
+ Type=Application
+ StartupNotify=true
+ Categories=GTK;System;Filesystem;
++Keywords=MATE;check;disk;usage;analyze;size;space;
+ OnlyShowIn=MATE;
+ X-MATE-Bugzilla-Bugzilla=MATE
+ X-MATE-Bugzilla-Product=mate-utils
+--- a/gsearchtool/mate-search-tool.desktop.in
++++ b/gsearchtool/mate-search-tool.desktop.in
+@@ -7,6 +7,7 @@
+ Type=Application
+ StartupNotify=true
+ Categories=GTK;Utility;Core;
++Keywords=MATE;search;files;locate;documents;folders;computer;name;content;find;tool;
+ OnlyShowIn=MATE;
+ X-MATE-DocPath=mate-search-tool/mate-search-tool.xml
+ X-MATE-Bugzilla-Bugzilla=MATE
+--- a/logview/data/mate-system-log.desktop.in.in
++++ b/logview/data/mate-system-log.desktop.in.in
+@@ -7,6 +7,7 @@
+ Type=Application
+ StartupNotify=true
+ Categories=GTK;System;Monitor;
++Keywords=MATE;monitor;view;system;log;files;logviewer;
+ OnlyShowIn=MATE;
+ X-MATE-DocPath=mate-system-log/mate-system-log.xml
+ X-MATE-Bugzilla-Bugzilla=MATE
+--- a/mate-dictionary/data/mate-dictionary.desktop.in.in
++++ b/mate-dictionary/data/mate-dictionary.desktop.in.in
+@@ -7,6 +7,7 @@
+ Icon=accessories-dictionary
+ StartupNotify=true
+ Categories=GTK;Office;Dictionary;
++Keywords=MATE;dictionary;applet;thesaurus;spelling;definitions;online;
+ OnlyShowIn=MATE;
+ X-MATE-DocPath=mate-dictionary/mate-dictionary.xml
+ X-MATE-Bugzilla-Bugzilla=MATE
+--- a/mate-screenshot/mate-screenshot.desktop.in
++++ b/mate-screenshot/mate-screenshot.desktop.in
+@@ -7,6 +7,7 @@
+ Icon=applets-screenshooter
+ StartupNotify=true
+ Categories=GTK;Utility;
++Keywords=MATE;screenshot;snapshot;desktop;window;image;
+ OnlyShowIn=MATE;
+ X-MATE-Bugzilla-Bugzilla=MATE
+ X-MATE-Bugzilla-Product=mate-utils
