@@ -211,6 +211,14 @@ Copyright: 1999, 2000, Red Hat, Inc.
            2007, Novell, Inc.
 License: LGPL-2+
 
+Files: po/*.po
+Copyright: THE PACKAGE'S COPYRIGHT HOLDER
+           2009, The Gnome Foundation
+License: GPL-2+ or LGPL-2.1+
+Comment:
+ Using licenses as found either in the COPYING or
+ the COPYING.libs file.
+
 Files: baobab/data/Makefile.am
        baobab/data/*.ui
        baobab/data/*.1
@@ -272,13 +280,15 @@ Files: baobab/data/Makefile.am
        mate-screenshot/*.convert
        mate-screenshot/*.in
        mate-screenshot/*.ui
+       po/LINGUAS
+       po/POTFILES.*
        Makefile.am
        configure.ac
        autogen.sh
 Copyright: *No copyright*
 License: GPL-2+ or LGPL-2.1+
 Comment:
- Using licenses either as found in the COPYING or 
+ Using licenses as found either in the COPYING or
  the COPYING.libs file.
 
 Files: debian/*
