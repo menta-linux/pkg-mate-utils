@@ -1,3 +1,19 @@
+mate-utils (1.8.0+dfsg1-2) unstable; urgency=low
+
+  [ Mike Gabriel ]
+  * debian/rules:
+    + Fix typo in tarball repacking code.
+    + Remove .la files before running dh_install.
+  * debian/patches:
+    + Add 0001_symlink-mate-panel-screenshot.patch. Symlink man page via
+      Makefile, not via dh_link.
+
+  [ Vangelis Mouhtsis ]
+  * debian/rules:
+    + Replace on dh_install --list-missing -> --fail-missing.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 05 May 2014 15:39:53 +0200
+
 mate-utils (1.8.0+dfsg1-1) unstable; urgency=low
 
   * Initial release. (Closes: #734990).
