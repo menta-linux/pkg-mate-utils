@@ -19,7 +19,7 @@ Author: Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
 +SUBDIRS = src data pixmaps
 --- a/configure.ac
 +++ b/configure.ac
-@@ -385,16 +385,13 @@
+@@ -386,16 +386,13 @@
  baobab/pixmaps/24x24/Makefile
  baobab/pixmaps/scalable/Makefile
  baobab/src/Makefile
@@ -36,7 +36,7 @@ Author: Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
  gsearchtool/libmateui-deprecated/Makefile
  
  mate-dictionary/Makefile
-@@ -406,7 +403,6 @@
+@@ -407,7 +404,6 @@
  mate-dictionary/docs/reference/Makefile
  mate-dictionary/docs/reference/gdict/Makefile
  mate-dictionary/docs/reference/gdict/version.xml
