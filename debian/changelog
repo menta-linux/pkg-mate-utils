@@ -1,3 +1,14 @@
+mate-utils (1.8.0+dfsg1-2) unstable; urgency=low
+
+  * debian/rules:
+    + Fix typo in tarball repacking code.
+  * debian/patches:
+    + Add 0001_symlink-mate-panel-screenshot.patch. Symlink man page via
+      Makefile, not via dh_link.
+    + Add 0002_provide-non-silent-builds.patch. Make non-silent builds possible.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 05 May 2014 15:39:53 +0200
+
 mate-utils (1.8.0+dfsg1-1) unstable; urgency=low
 
   * Initial release. (Closes: #734990).
