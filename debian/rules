@@ -20,6 +20,9 @@ DEB_CONFIGURE_EXTRA_FLAGS += --disable-scrollkeeper \
 
 DEB_CONFIGURE_SCRIPT := ./autogen.sh
 
+common-install-indep::
+	rm -fv debian/tmp/usr/lib/*.la
+
 get-orig-source: $(PKG)_$(VER)$(DTYPE).orig.tar.xz $(info I: $(PKG)_$(VER)$(DTYPE))
 	@
 
