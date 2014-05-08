@@ -1,3 +1,10 @@
+mate-utils (1.8.0+dfsg1-3) unstable; urgency=low
+
+  * debian/rules:
+    + Fix FTBFS on binary-only builds introduced by last package upload.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Thu, 08 May 2014 13:59:14 +0200
+
 mate-utils (1.8.0+dfsg1-2) unstable; urgency=low
 
   [ Mike Gabriel ]
