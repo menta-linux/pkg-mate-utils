@@ -1,3 +1,6 @@
+Description: Symlink mate-panel-screenshot.1 man page to mate-screenshot.1 man page
+Author: Sander Sweers <https://github.com/infirit>
+Origin: https://github.com/mate-desktop/mate-utils/commit/c323f2af04672f6bcdebe01461738552245df868
 --- a/mate-screenshot/Makefile.am
 +++ b/mate-screenshot/Makefile.am
 @@ -88,3 +88,5 @@
