@@ -91,6 +91,8 @@ Section: libs
 Architecture: any
 Depends: ${misc:Depends},
          ${shlibs:Depends},
+Breaks: mate-utils (<< 1.8.0),
+Replaces: mate-utils (<< 1.8.0),
 Description: MATE desktop utilities (matedict library)
  The MATE dictionary is a program which can look up the definition of words
  over the internet (including a panel applet to do the same). MATE
@@ -120,6 +122,8 @@ Architecture: any
 Provides: libmatedict-dbg
 Depends: ${misc:Depends},
          libmatedict6 (= ${binary:Version}),
+Breaks: mate-utils-dbg (<< 1.8.0),
+Replaces: mate-utils-dbg (<< 1.8.0),
 Description: MATE desktop utilities (matedict debugging symbols)
  The MATE dictionary is a program which can look up the definition of words
  over the internet (including a panel applet to do the same). MATE
