@@ -24,7 +24,6 @@ Files: mate-dictionary/libgdict/gdict-client-context.c
        mate-dictionary/libgdict/gdict-strategy-chooser.h
        mate-dictionary/libgdict/gdict-utils.c
        mate-dictionary/libgdict/gdict-utils.h
-       mate-dictionary/libgdict/gdict-version.h
        mate-dictionary/libgdict/gdict.h
 Copyright: 2005-2006, Emmanuele Bassi <ebassi@gmail.com>
 License: LGPL-2+
@@ -212,6 +211,8 @@ Copyright: 1999, 2000, Red Hat, Inc.
 License: LGPL-2+
 
 Files: po/*.po
+       po/ChangeLog
+       po/gnome-copyrights.txt
 Copyright: THE PACKAGE'S COPYRIGHT HOLDER
            2009, The Gnome Foundation
 License: GPL-2+ or LGPL-2.1+
@@ -219,12 +220,17 @@ Comment:
  Using licenses as found either in the COPYING or
  the COPYING.libs file.
 
-Files: baobab/data/Makefile.am
+Files: .tx/config
+       baobab/data/Makefile.am
        baobab/data/*.ui
        baobab/data/*.1
        baobab/data/*.convert
        baobab/data/*.in
+       baobab/AUTHORS
+       baobab/ChangeLog
        baobab/Makefile.am
+       baobab/README
+       baobab/TODO
        baobab/pixmaps/24x24/Makefile.am
        baobab/pixmaps/24x24/*.png
        baobab/pixmaps/scalable/Makefile.am
@@ -235,11 +241,15 @@ Files: baobab/data/Makefile.am
        gsearchtool/data/Makefile.am
        gsearchtool/data/*.png
        gsearchtool/libmateui-deprecated/Makefile.am
+       gsearchtool/libmateui-deprecated/README
+       gsearchtool/AUTHORS
+       gsearchtool/ChangeLog
        gsearchtool/Makefile.am
        gsearchtool/*.1
        gsearchtool/*.convert
        gsearchtool/*.in
        libeggsmclient/Makefile.am
+       libeggsmclient/README
        logview/data/Makefile.am
        logview/data/*.1
        logview/data/*.convert
@@ -248,7 +258,9 @@ Files: baobab/data/Makefile.am
        logview/data/*.xml
        logview/tests/Makefile.am
        logview/tests/test-reader.c
+       logview/ChangeLog
        logview/Makefile.am
+       logview/TODO
        logview/logview-marshal.list
        m4/Makefile.am
        m4/shave-libtool.in
@@ -260,6 +272,7 @@ Files: baobab/data/Makefile.am
        mate-dictionary/data/*.in
        mate-dictionary/data/*.ui
        mate-dictionary/data/*.xml
+       mate-dictionary/docs/reference/gdict/ChangeLog
        mate-dictionary/docs/reference/gdict/Makefile.am
        mate-dictionary/docs/reference/gdict/gdict*
        mate-dictionary/docs/reference/gdict/*.in
@@ -267,14 +280,15 @@ Files: baobab/data/Makefile.am
        mate-dictionary/docs/Makefile.am
        mate-dictionary/docs/source-configuration.txt
        mate-dictionary/libgdict/Makefile.am
-       mate-dictionary/libgdict/gdict-enum-types.c
-       mate-dictionary/libgdict/gdict-enum-types.h
-       mate-dictionary/libgdict/gdict-marshal.c
        mate-dictionary/libgdict/*.in
        mate-dictionary/libgdict/*.list
        mate-dictionary/src/Makefile.am
        mate-dictionary/src/main.c
+       mate-dictionary/AUTHORS
        mate-dictionary/Makefile.am
+       mate-dictionary/README
+       mate-dictionary/TODO
+       mate-screenshot/ChangeLog
        mate-screenshot/Makefile.am
        mate-screenshot/*.1
        mate-screenshot/*.convert
@@ -282,7 +296,14 @@ Files: baobab/data/Makefile.am
        mate-screenshot/*.ui
        po/LINGUAS
        po/POTFILES.*
+       AUTHORS
+       COPYING
+       COPYING.libs
+       ChangeLog
        Makefile.am
+       NEWS
+       README
+       THANKS
        configure.ac
        autogen.sh
 Copyright: *No copyright*
