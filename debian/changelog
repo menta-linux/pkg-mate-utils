@@ -1,3 +1,11 @@
+mate-utils (1.8.1+dfsg1-2) unstable; urgency=medium
+
+  * debian/patches:
+    + Add 0001_mate-dictionary-fix-double-free-error.patch. Avoid crashes of
+      mate-dictionary due to double-free error. (Closes: #779856).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 09 Mar 2015 09:15:06 +0100
+
 mate-utils (1.8.1+dfsg1-1) unstable; urgency=medium
 
   [ Vangelis Mouhtsis ]
