@@ -1,3 +1,12 @@
+mate-utils (1.8.2+dfsg1-2) unstable; urgency=medium
+
+  * Uploading to unstable again.
+  * debian/patches:
+    + Add 0002_fix-errmsg-text.patch. Show actual error message if loading of
+      the mate-screenshot UI fails. (Closes: #783162).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 11 May 2015 09:14:31 +0200
+
 mate-utils (1.8.2+dfsg1-1) experimental; urgency=medium
 
   * New upstream release.
