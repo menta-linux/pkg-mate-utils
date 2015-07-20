@@ -29,6 +29,7 @@ common-install-arch:: remove-cruft
 
 remove-cruft::
 	rm -fv debian/tmp/usr/lib/*.la
+	rm -fv debian/tmp/usr/share/MateConf/gsettings/*.convert
 
 get-orig-source: $(PKG)_$(VER)$(DTYPE).orig.tar.xz $(info I: $(PKG)_$(VER)$(DTYPE))
 	@
