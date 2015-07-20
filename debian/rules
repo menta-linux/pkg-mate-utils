@@ -18,8 +18,7 @@ DEB_DH_INSTALL_ARGS += --fail-missing
 DEB_DH_INSTALLCHANGELOGS_ARGS = NEWS
 DEB_INSTALL_DOCS_ALL = README AUTHORS
 
-DEB_CONFIGURE_EXTRA_FLAGS += --disable-scrollkeeper \
-                             --disable-silent-rules \
+DEB_CONFIGURE_EXTRA_FLAGS += --disable-silent-rules \
                              --libexecdir=/usr/lib/mate-utils
 
 DEB_CONFIGURE_SCRIPT := ./autogen.sh
