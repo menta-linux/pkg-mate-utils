@@ -1,3 +1,23 @@
+mate-utils (1.10.2+dfsg1-1~exp1) experimental; urgency=medium
+
+  * New upstream release.
+  * debian/control:
+    + Add Martin Wimpress to Uploaders: field.
+    + Versioned B-D: mate-common (>= 1.10).
+  * debian/rules:
+    + Create orig tarball in ../ rather than in $(DESTDIR).
+    + Drop --disable-scrollkeeper configure option. Not supported.
+  * debian/{rules,mate-utils-common.install}:
+    + Don't ship *.convert files anymore.
+  * debian/mate-utils-common.install:
+    + Add files in usr/share/appdata.
+  * debian/patches:
+    + Drop 0002_fix-errmsg-text.patch. Applied upstream.
+    + Update 2001_omit-gfdl-licensed-help-files.patch to new upstream
+      release.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Tue, 21 Jul 2015 00:39:00 +0200
+
 mate-utils (1.8.2+dfsg1-2) unstable; urgency=medium
 
   * Uploading to unstable again.
