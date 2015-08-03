@@ -1,3 +1,27 @@
+mate-utils (1.10.2-2) UNRELEASED; urgency=medium
+
+  * debian/control:
+    + Update for new upstream release.
+    + Process with wrap-and-sort.
+  * debian/libmatedict-dev.install:
+    + Update for new upstream release.
+  * debian/libmatedict6.install:
+    + Update for new upstream release.
+  * debian/mate-utils-common.install:
+    + Update for new upstream release.
+  * debian/mate-utils.install:
+    + Update for new upstream release.
+  * debian/rules:
+    + Update for new upstream release.
+    + Remove dfsg suffix.
+  * debian/watch:
+    + Remove dfsg suffix.
+  * debian/patches:
+    + Drop 2001_omit-gfdl-licensed-help-files.patch, mate-utils help is
+    dfsg compliant.
+
+ -- Martin Wimpress <code@flexion.org>  Mon, 03 Aug 2015 20:11:54 +0100
+
 mate-utils (1.10.2+dfsg1-1~exp1) experimental; urgency=medium
 
   * New upstream release.
