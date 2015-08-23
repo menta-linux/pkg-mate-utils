@@ -1,4 +1,4 @@
-mate-utils (1.10.2+gfdl1-1) UNRELEASED; urgency=medium
+mate-utils (1.10.2+gfdl1-1) unstable; urgency=medium
 
   [ Martin Wimpress ]
   * debian/control:
@@ -14,12 +14,14 @@ mate-utils (1.10.2+gfdl1-1) UNRELEASED; urgency=medium
     + Update for new upstream release.
   * debian/rules:
     + Update for new upstream release.
-    + Remove dfsg suffix.
+    + Remove +dfsg1 suffix.
   * debian/watch:
-    + Remove dfsg suffix.
+    + Remove +dfsg1 suffix.
   * debian/patches:
     + Drop 2001_omit-gfdl-licensed-help-files.patch, mate-utils help is
-    dfsg compliant.
+      DFSG compliant.
+  * debian/copyright:
+    + Add copyright attributions for help authors and translators.
 
   [ Mike Gabriel ]
   * Re-upload to unstable.
@@ -27,9 +29,12 @@ mate-utils (1.10.2+gfdl1-1) UNRELEASED; urgency=medium
       upstream version greater than the previous +dfsg1 upload.
       FIXME: drop the upstream version suffix completely with next upstream
       release).
+  * debian/rules,debian/mate-utils-common.install:
+    + Stop installing MateConf .convert file/folder.
+  * debian/copyright:
+    + Use same indentation style for help files.
 
-
- -- Mike Gabriel <sunweaver@debian.org>  Fri, 21 Aug 2015 17:36:23 +0200
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 23 Aug 2015 21:12:13 +0200
 
 mate-utils (1.10.2+dfsg1-1~exp1) experimental; urgency=medium
 
