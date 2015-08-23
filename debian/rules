@@ -8,7 +8,7 @@ DHFLAGS=--parallel
 override_dh_install:
 	rm -rfv debian/tmp/usr/lib/*/*.a
 	rm -rfv debian/tmp/usr/lib/*/*.la
-	rm -fv debian/tmp/usr/share/MateConf/
+	rm -rfv debian/tmp/usr/share/MateConf/
 	dh_install --fail-missing
 
 override_dh_auto_configure:
