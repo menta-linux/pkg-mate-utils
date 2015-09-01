@@ -1,3 +1,9 @@
+mate-utils (1.10.3-1) UNRELEASED; urgency=medium
+
+  * New upstream release.
+
+ -- Martin Wimpress <code@flexion.org>  Tue, 01 Sep 2015 12:47:44 +0100
+
 mate-utils (1.10.2+gfdl1-1) unstable; urgency=medium
 
   [ Martin Wimpress ]
