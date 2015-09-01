@@ -430,10 +430,6 @@ Files: .tx/config
        logview/Makefile.am
        logview/TODO
        logview/logview-marshal.list
-       m4/Makefile.am
-       m4/shave-libtool.in
-       m4/shave.in
-       m4/shave.m4
        mate-dictionary/data/Makefile.am
        mate-dictionary/data/*.1
        mate-dictionary/data/*.convert
