@@ -15,11 +15,11 @@ Build-Depends: autotools-dev,
                libglib2.0-dev,
                libgtk2.0-dev,
                libgtop2-dev,
-               libmate-panel-applet-dev,
+               libmate-panel-applet-dev (>= 1.12),
                libx11-dev,
                libxext-dev,
                libxt-dev,
-               mate-common (>= 1.10),
+               mate-common (>= 1.12),
                x11proto-xext-dev,
                xsltproc,
                yelp-tools,
@@ -49,8 +49,8 @@ Description: MATE desktop utilities
 Package: mate-utils-common
 Architecture: all
 Depends: ${misc:Depends},
-Replaces: mate-utils (<< 1.9.0),
-Breaks: mate-utils (<< 1.9.0),
+Replaces: mate-utils (<< 1.11.0),
+Breaks: mate-utils (<< 1.11.0),
 Description: MATE desktop utilities (common files)
  This package contains all the tools bundled as MATE utilities:
   - mate-disk-usage-analyzer, a disk usage analyser
