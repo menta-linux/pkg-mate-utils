@@ -27,8 +27,8 @@ Build-Depends: autotools-dev,
                zlib1g-dev,
 Standards-Version: 3.9.6
 Homepage: http://www.mate-desktop.org/
-Vcs-Browser: http://anonscm.debian.org/gitweb/?p=pkg-mate/mate-utils.git;a=summary
-Vcs-Git: git://anonscm.debian.org/pkg-mate/mate-utils.git
+Vcs-Browser: https://anonscm.debian.org/git/pkg-mate/mate-utils.git
+Vcs-Git: https://anonscm.debian.org/git/pkg-mate/mate-utils.git
 
 Package: mate-utils
 Architecture: any
