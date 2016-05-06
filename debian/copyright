@@ -392,7 +392,6 @@ Files: .tx/config
        baobab/data/Makefile.am
        baobab/data/*.ui
        baobab/data/*.1
-       baobab/data/*.convert
        baobab/data/*.in
        baobab/AUTHORS
        baobab/ChangeLog
@@ -413,12 +412,10 @@ Files: .tx/config
        gsearchtool/ChangeLog
        gsearchtool/Makefile.am
        gsearchtool/*.1
-       gsearchtool/*.convert
        gsearchtool/*.in
        gsearchtool/src/Makefile.am
        gsearchtool/libeggsmclient/Makefile.am
        logview/data/*.1
-       logview/data/*.convert
        logview/data/*.in
        logview/data/*.ui
        logview/data/*.xml
@@ -433,7 +430,6 @@ Files: .tx/config
        logview/TODO
        mate-dictionary/data/Makefile.am
        mate-dictionary/data/*.1
-       mate-dictionary/data/*.convert
        mate-dictionary/data/*.in
        mate-dictionary/data/*.ui
        mate-dictionary/data/*.xml
@@ -456,7 +452,6 @@ Files: .tx/config
        mate-screenshot/ChangeLog
        mate-screenshot/Makefile.am
        mate-screenshot/*.1
-       mate-screenshot/*.convert
        mate-screenshot/*.in
        mate-screenshot/*.ui
        mate-screenshot/data/Makefile.am
