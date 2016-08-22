@@ -1,8 +1,14 @@
-mate-utils (1.14.1-1) UNRELEASED; urgency=medium
+mate-utils (1.14.1-1) unstable; urgency=medium
 
+  [ Martin Wimpress ]
   * New upstream release.
 
- -- Martin Wimpress <code@flexion.org>  Wed, 17 Aug 2016 14:46:34 +0100
+  [ Vangelis Mouhtsis ]
+  * debian/{control,rules}:
+    + dbgsym: Don't build dbg:packages anymore.
+      See https://wiki.debian.org/AutomaticDebugPackages.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 22 Aug 2016 13:40:51 +0200
 
 mate-utils (1.14.0-1) unstable; urgency=medium
 
