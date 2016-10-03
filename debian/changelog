@@ -1,10 +1,17 @@
-mate-utils (1.16.0-1) UNRELEASED; urgency=medium
+mate-utils (1.16.0-1) unstable; urgency=medium
 
+  [ Martin Wimpress ]
   * New upstream release.
-  * debian/changelog:
-    + Dependencies updated for MATE 1.16.
 
- -- Martin Wimpress <code@flexion.org>  Fri, 23 Sep 2016 10:46:48 +0100
+  [ Vangelis Mouhtsis ]
+  * debian/changelog:
+    + Fix missing changelog items for 1.15.1-0ubuntu1 upload.
+  * debian/control:
+    + Dependencies updated for MATE 1.16.
+  * debian/watch:
+    + Update version matching again to _not_ support development releases.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 03 Oct 2016 22:02:05 +0200
 
 mate-utils (1.15.1-0ubuntu1) yakkety; urgency=medium
 
