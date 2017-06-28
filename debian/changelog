@@ -1,3 +1,11 @@
+mate-utils (1.16.1-1) UNRELEASED; urgency=medium
+
+  * New upstream release (still 1.16 series).
+    - mate-dictionary: include correct header to fix occasional FTBFS. (Closes:
+      #865890).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Wed, 28 Jun 2017 10:26:24 +0200
+
 mate-utils (1.16.0-1) unstable; urgency=medium
 
   [ Martin Wimpress ]
