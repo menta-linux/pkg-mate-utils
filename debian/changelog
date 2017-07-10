@@ -10,7 +10,17 @@ mate-utils (1.18.2-1) UNRELEASED; urgency=medium
   [ Aron Xu ]
   * New upstream release.
 
- -- Aron Xu <aron@debian.org>  Fri, 07 Jul 2017 01:52:48 +0800
+  [ Vangelis Mouhtsis ]
+  * debian/compat:
+    + Update compat version.
+  * debian/control:
+    + Bump debhelper version to (>= 10.3~).
+  * debian/control:
+    + Bump Standards-Version: to 4.0.0. No changes needed.
+  * debian/rules:
+    + Add new block for override_dh_missing.
+
+ -- Vangelis Mouhtsis <vangelis@gnugr.org>  Mon, 10 Jul 2017 07:47:23 +0300
 
 mate-utils (1.16.1-1) unstable; urgency=medium
 
