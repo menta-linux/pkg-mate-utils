@@ -1,4 +1,7 @@
-mate-utils (1.18.2-1) UNRELEASED; urgency=medium
+mate-utils (1.18.2-1) unstable; urgency=medium
+
+  [ Aron Xu ]
+  * New upstream release.
 
   [ Martin Wimpress ]
   * debian/control: Dependencies updated for MATE 1.17.
@@ -6,9 +9,6 @@ mate-utils (1.18.2-1) UNRELEASED; urgency=medium
   * debian/control: Dependencies updated for MATE 1.18.
   * debian/copyright: Update copyright attributions.
   * debian/rules: Add --disable-silent-rules, as used in other packages.
-
-  [ Aron Xu ]
-  * New upstream release.
 
   [ Vangelis Mouhtsis ]
   * debian/compat:
@@ -22,7 +22,7 @@ mate-utils (1.18.2-1) UNRELEASED; urgency=medium
   * debian/rules:
     + Disable autoreconf, handled by autogen.sh.
 
- -- Vangelis Mouhtsis <vangelis@gnugr.org>  Mon, 10 Jul 2017 07:47:23 +0300
+ -- Mike Gabriel <sunweaver@debian.org>  Tue, 25 Jul 2017 15:04:14 +0200
 
 mate-utils (1.16.1-1) unstable; urgency=medium
 
