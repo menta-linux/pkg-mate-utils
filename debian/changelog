@@ -1,8 +1,9 @@
-mate-utils (1.18.3-1) UNRELEASED; urgency=medium
+mate-utils (1.18.3-1) unstable; urgency=medium
 
+  [ Martin Wimpress ]
   * New upstream release.
 
- -- Martin Wimpress <martin.wimpress@ubuntu.com>  Thu, 26 Oct 2017 20:27:58 +0100
+ -- Mike Gabriel <sunweaver@debian.org>  Thu, 02 Nov 2017 09:46:39 +0100
 
 mate-utils (1.18.2-1) unstable; urgency=medium
 
