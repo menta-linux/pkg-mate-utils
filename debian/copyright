@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: MATE Utils
 Upstream-Contact: Martin Wimpress <martin@mate-desktop.org>
-Source: http://git.mate-desktop.org/mate-utils/
+Source: https://git.mate-desktop.org/mate-utils/
 
 Files: mate-dictionary/libgdict/gdict-client-context.c
        mate-dictionary/libgdict/gdict-client-context.h
