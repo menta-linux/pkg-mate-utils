@@ -210,7 +210,8 @@ Copyright: 1999, 2000, Red Hat, Inc.
            2007, Novell, Inc.
 License: LGPL-2+
 
-Files: po/*.po
+Files: mate-utils.pot
+       po/*.po
        po/gnome-copyrights.txt
 Copyright: 2009, The Gnome Foundation
 License: GPL-2+ or LGPL-2.1+
@@ -463,6 +464,7 @@ Files: .tx/config
        README
        THANKS
        configure.ac
+       makepot
        autogen.sh
 Copyright: *No copyright*
 License: GPL-2+ or LGPL-2.1+
