@@ -1,3 +1,16 @@
+mate-utils (1.20.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/control:
+    + Bump Standards-Version: to 4.3.0. No changes needed.
+    + White-space clean-up at EOF.
+  * debian/copyright:
+    + Update copyright attributions.
+  * debian/libmatedict6.symbols:
+    + Add Build-Depends-Package: meta data field.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Wed, 09 Jan 2019 13:26:23 +0100
+
 mate-utils (1.20.1-1) unstable; urgency=medium
 
   * New upstream release.
