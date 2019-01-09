@@ -464,8 +464,12 @@ Files: .tx/config
        README
        THANKS
        configure.ac
-       makepot
        autogen.sh
+       makepot
+       mate-dictionary.pot
+       mate-disk-usage-analyzer.pot
+       mate-search-tool.pot
+       mate-system-log.pot
 Copyright: *No copyright*
 License: GPL-2+ or LGPL-2.1+
 Comment:
