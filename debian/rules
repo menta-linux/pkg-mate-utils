@@ -15,17 +15,17 @@ override_dh_missing:
 override_dh_install:
 	rm -rfv debian/tmp/usr/lib/*/*.a
 	rm -rfv debian/tmp/usr/lib/*/*.la
-	mkdir -p debian/tmp/usr/share/metainfo/
-	mv debian/tmp/usr/share/appdata/*.xml debian/tmp/usr/share/metainfo/
 	dh_install
 
 override_dh_auto_configure:
+	# Disable pt language for search tool help.
+	# Workaround intermitent FTBFS: https://github.com/itstool/itstool/issues/36
+	sed -i s/"IGNORE_HELP_LINGUAS ="/"IGNORE_HELP_LINGUAS = pt"/g gsearchtool/help/Makefile.am
 	NOCONFIGURE=1 ./autogen.sh
 	dh_auto_configure $(DHFLAGS) -- \
 		--libexecdir=/usr/lib/mate-utils \
 		--disable-silent-rules \
-		--disable-static \
-		--disable-maintainer-flags
+		--disable-static
 
 override_dh_strip:
 	dh_strip -pmate-utils --dbgsym-migration='mate-utils-dbg (<< 1.14.0-2~)'
