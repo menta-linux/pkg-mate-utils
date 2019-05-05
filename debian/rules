@@ -18,9 +18,6 @@ override_dh_install:
 	dh_install
 
 override_dh_auto_configure:
-	# Disable pt language for search tool help.
-	# Workaround intermitent FTBFS: https://github.com/itstool/itstool/issues/36
-	sed -i s/"IGNORE_HELP_LINGUAS ="/"IGNORE_HELP_LINGUAS = pt"/g gsearchtool/help/Makefile.am
 	NOCONFIGURE=1 ./autogen.sh
 	dh_auto_configure $(DHFLAGS) -- \
 		--libexecdir=/usr/lib/mate-utils \
