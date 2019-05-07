@@ -398,11 +398,8 @@ Files: .tx/config
        baobab/Makefile.am
        baobab/README
        baobab/TODO
-       baobab/pixmaps/24x24/Makefile.am
-       baobab/pixmaps/24x24/*.png
-       baobab/pixmaps/scalable/Makefile.am
-       baobab/pixmaps/scalable/*.svg
        baobab/pixmaps/Makefile.am
+       baobab/pixmaps/hicolor_apps_scalable_mate-disk-usage-analyzer.svg       
        baobab/pixmaps/*.png
        baobab/src/Makefile.am
        gsearchtool/data/Makefile.am
