@@ -1,3 +1,15 @@
+mate-utils (1.24.0-1) UNRELEASED; urgency=medium
+
+  [ Mike Gabriel ]
+  * debian/control:
+    + Bump Standards-Version: to 4.4.1. No changes needed.
+    + Add Rules-Requires-Root: field and set it to no.
+  * debian/upstream/metadata:
+    + Drop obsolete fields Contact: and Name:.
+    + Append .git suffix to URLs in Repository: field.
+
+ -- Martin Wimpress <martin.wimpress@ubuntu.com>  Thu, 13 Feb 2020 17:10:59 +0000
+
 mate-utils (1.22.2-1) unstable; urgency=medium
 
   [ Martin Wimpress ]
