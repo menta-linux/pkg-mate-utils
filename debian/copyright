@@ -198,6 +198,10 @@ Files: logview/src/logview-main.c
 Copyright: 2004-2008, Vincent Noel, Cosimo Cecchi and others
 License: GPL-2+
 
+Files: mate-disk-image-mounter/src/main.c
+Copyright: 2012, Red Hat, Inc.
+License: GPL-2+
+
 Files: gsearchtool/libeggsmclient/eggsmclient-xsmp.c
 Copyright: 1998, Carsten Schaar
            1998, The Open Group
@@ -391,16 +395,18 @@ License: GFDL-1.1+
 Files: .travis.yml
        .tx/config
        .github/issue_template.md
+       .github/FUNDING.yml
        baobab/data/Makefile.am
        baobab/data/*.ui
        baobab/data/*.1
        baobab/data/*.in
+       baobab/data/org.mate.disk-usage-analyzer.gresource.xml
        baobab/AUTHORS
        baobab/Makefile.am
        baobab/README
        baobab/TODO
        baobab/pixmaps/Makefile.am
-       baobab/pixmaps/hicolor_apps_scalable_mate-disk-usage-analyzer.svg       
+       baobab/pixmaps/hicolor_apps_scalable_mate-disk-usage-analyzer.svg
        baobab/pixmaps/*.png
        baobab/src/Makefile.am
        gsearchtool/data/Makefile.am
@@ -444,18 +450,21 @@ Files: .travis.yml
        mate-dictionary/Makefile.am
        mate-dictionary/README
        mate-dictionary/TODO
+       mate-disk-image-mounter/Makefile.am
+       mate-disk-image-mounter/data/Makefile.am
+       mate-disk-image-mounter/data/mate-disk-image-mounter.desktop.in
+       mate-disk-image-mounter/src/Makefile.am
        mate-screenshot/Makefile.am
        mate-screenshot/*.1
        mate-screenshot/*.in
        mate-screenshot/*.ui
        mate-screenshot/data/Makefile.am
+       mate-screenshot/data/org.mate.screenshot.gresource.xml
        mate-screenshot/src/Makefile.am
        po/LINGUAS
+       po/Makevars
        po/POTFILES.*
        AUTHORS
-       COPYING
-       COPYING.docs
-       COPYING.libs
        ChangeLog
        Makefile.am
        NEWS
