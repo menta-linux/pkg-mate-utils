@@ -1,4 +1,4 @@
-mate-utils (1.24.0-1) UNRELEASED; urgency=medium
+mate-utils (1.24.0-1) unstable; urgency=medium
 
   [ Mike Gabriel ]
   * debian/control:
@@ -10,8 +10,12 @@ mate-utils (1.24.0-1) UNRELEASED; urgency=medium
 
   [ Martin Wimpress ]
   * New upstream release.
+  * debian/copyright:
+    + Update copyright attributions.
+  * debian/control:
+    + Add B-D libudisks2-dev.
 
- -- Martin Wimpress <martin.wimpress@ubuntu.com>  Thu, 13 Feb 2020 17:10:59 +0000
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 14 Feb 2020 20:32:18 +0100
 
 mate-utils (1.22.2-1) unstable; urgency=medium
 
