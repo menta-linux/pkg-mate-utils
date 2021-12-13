@@ -3,7 +3,7 @@ Description: Mark broken translation string as fuzzy in pt.po translation
 
 --- a/gsearchtool/help/pt/pt.po
 +++ b/gsearchtool/help/pt/pt.po
-@@ -201,6 +201,7 @@
+@@ -90,6 +90,7 @@
  
  #. (itstool) path: authorgroup/author
  #: C/index.docbook:73
