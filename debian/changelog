@@ -1,8 +1,22 @@
-mate-utils (1.26.0-1) UNRELEASED; urgency=medium
+mate-utils (1.26.0-1) unstable; urgency=medium
 
+  [ Martin Wimpress ]
   * New upstream release.
 
- -- Martin Wimpress <code@wimpress.io>  Sat, 21 Aug 2021 18:03:06 +0100
+  [ Mike Gabriel ]
+  * debian/patches:
+    + Trivial rebase of 1001_fix-gsearchtool-pt-help-translation.patch, Patch
+      is still required.
+  * debian/control:
+    + Add B-D: mate-submodules-source (>= 0.0~git20210623.f3091f9).
+  * debian/rules:
+    + Unpack libegg (mate-submodules) at the beginning of dh_auto_configure.
+  * debian/watch:
+    + Use format version 4.
+  * debian/copyright:
+    + Update copyright attributions.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 13 Dec 2021 08:11:24 +0100
 
 mate-utils (1.24.0-1) unstable; urgency=medium
 
