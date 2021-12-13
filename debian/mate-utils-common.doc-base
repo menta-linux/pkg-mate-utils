@@ -1,0 +1,9 @@
+Document: mate-utils
+Title: mate-utils documentation
+Author: MATE Desktop Team
+Abstract: This document describes the mate-utils toolset.
+Section: Programming/C
+
+Format: HTML
+Index: /usr/share/doc/mate-utils/html/index.html
+Files: /usr/share/doc/mate-utils/html/*
