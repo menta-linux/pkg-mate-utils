@@ -1,3 +1,9 @@
+mate-utils (1.26.1-1) UNRELEASED; urgency=medium
+
+  * New upstream release. (Closes: #XXXXXXX).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 25 Sep 2023 00:03:33 +0200
+
 mate-utils (1.26.0-1) unstable; urgency=medium
 
   [ Martin Wimpress ]
