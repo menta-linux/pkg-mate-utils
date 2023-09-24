@@ -1,8 +1,13 @@
-mate-utils (1.26.1-1) UNRELEASED; urgency=medium
+mate-utils (1.26.1-1) unstable; urgency=medium
 
-  * New upstream release. (Closes: #XXXXXXX).
+  * New upstream release.
+    - Fix various memory leaks. (Closes: #1052579).
+  * debian/control:
+    + Bump Standards-Version: to 4.6.2. No changes needed.
+  * debian/copyright:
+    + Update copyright attribution for debian/.
 
- -- Mike Gabriel <sunweaver@debian.org>  Mon, 25 Sep 2023 00:03:33 +0200
+ -- Mike Gabriel <sunweaver@debian.org>  Mon, 25 Sep 2023 00:04:28 +0200
 
 mate-utils (1.26.0-1) unstable; urgency=medium
 
