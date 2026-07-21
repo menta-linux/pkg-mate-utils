@@ -1,3 +1,11 @@
+mate-utils (1.26.1-2) unstable; urgency=medium
+
+  * Team upload.
+  * d/patches/1002-replace-fork-save-with-sync-save.patch:
+    - Replace fork save with sync save. (Closes: #1129377, #1132384)
+
+ -- Leandro Cunha <leandrocunha016@gmail.com>  Tue, 21 Jul 2026 12:52:46 -0300
+
 mate-utils (1.26.1-1) unstable; urgency=medium
 
   * New upstream release.
