@@ -1,3 +1,43 @@
+mate-utils (1.29.1+git20261117.1745848-1menta1) unstable; urgency=medium
+
+  * Menta Linux build of upstream main at commit 1745848 (2026-11-17,
+    'wayland: Add window capture to mate-screenshot'), 6 commits after
+    1.29.1. Orig tarball is a git snapshot.
+  * debian/patches: Drop 2001_wayland-window-capture.patch, merged
+    upstream (PR #403).
+  * debian/rules: Configure with --enable-wayland=yes --enable-in-
+    process=yes so configure fails instead of silently dropping Wayland
+    support.
+  * debian/control: Wayland build-deps already require libgtk-layer-
+    shell-dev (>= 0.6), wayland-protocols (>= 1.24) (taken from trixie-
+    backports on stable).
+
+ -- Menta Linux <packages@menta-linux.invalid>  Sun, 22 Nov 2026 20:53:31 -0700
+
+mate-utils (1.29.1-1menta1) unstable; urgency=medium
+
+  * Menta Linux rebuild: new upstream release 1.29.1 (development
+    snapshot).
+  * debian/patches: Add 2001_wayland-window-capture.patch (mate-
+    desktop/mate-utils PR #403, head a0e5a2d): native Wayland window
+    capture for mate-screenshot.
+  * debian/patches: Drop 1002-replace-fork-save-with-sync-save.patch,
+    merged upstream.
+  * debian/control: Build-Depend on libgtk-layer-shell-dev, libwayland-
+    dev, libwayland-bin and wayland-protocols.
+  * debian/rules: Configure with --enable-wayland --enable-in-process.
+  * debian/watch: Track GitHub releases.
+  * debian/mate-utils.install, debian/mate-utils-common.install: In-
+    process dictionary applet is now a module in
+    /usr/lib/<multiarch>/mate-utils/; no applet executable in libexecdir
+    and no D-Bus service file are installed any more.
+  * debian/rules: Remove libtool .la file of the in-process applet
+    module.
+  * debian/rules: Do not ship the gtk-doc HTML that the 1.29.1 tarball
+    now installs (docs are not built and were never packaged).
+
+ -- Menta Linux <packages@menta-linux.invalid>  Sat, 14 Nov 2026 17:18:01 -0700
+
 mate-utils (1.26.1-2) unstable; urgency=medium
 
   [ Leandro Cunha ]
